@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Berisik - Belajar Sendiri Asik</title>
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Optional: Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+      /* Warna cerah dan modern */
+      :root{
+        --brand-1: #ff6b6b; /* coral */
+        --brand-2: #ffd54f; /* yellow */
+        --brand-3: #6be4ff; /* aqua */
+        --muted: #6c757d;
+      }
+      body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+      .hero{background: linear-gradient(135deg,var(--brand-1),var(--brand-3)); color:#fff}
+      .btn-accent{background:rgba(0,0,0,0.08); border:0}
+      .feature-icon{font-size:2rem; color:var(--brand-1)}
+      .card-img-top{height:180px; object-fit:cover}
+      footer{background:#f8f9fa}
+    </style>
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <!-- Logo teks 'Berisik' dan menu (Home, Tentang, Kelas, Kontak) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="#">Berisik</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+            <li class="nav-item"><a class="nav-link" href="#kelas">Kelas</a></li>
+            <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <!-- Banner besar dengan judul, deskripsi singkat, tombol 'Mulai Belajar' dan gambar placeholder -->
+    <header class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 text-white">
+            <h1 class="display-5 fw-bold">Berisik — Belajar Sendiri Asik</h1>
+            <p class="lead">Platform edukasi mandiri dengan kelas praktis, materi up-to-date, dan komunitas suportif. Mulai perjalanan belajarmu sekarang.</p>
+            <a href="#kelas" class="btn btn-light btn-lg me-2">Mulai Belajar</a>
+            <a href="#tentang" class="btn btn-outline-light btn-lg btn-accent">Pelajari Lebih Lanjut</a>
+          </div>
+          <div class="col-lg-6 mt-4 mt-lg-0">
+            <!-- Placeholder gambar menarik dari Unsplash -->
+            <img src="https://images.unsplash.com/vector-1756773357488-d9a2794b1845?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8a29tcHV0ZXIlMjBzaXN3YXxlbnwwfHwwfHx8MA%3D%3D" alt="Hero image" class="img-fluid rounded shadow-lg">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FEATURES / TENTANG -->
+    <!-- Menggunakan Grid system untuk 3 kolom menjelaskan keunggulan platform -->
+    <section id="tentang" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Kenapa Berisik?</h2>
+          <p class="text-muted">Belajar mandiri jadi lebih mudah, menyenangkan, dan efektif.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="feature-icon"><i class="bi bi-journal-bookmark"></i></div>
+                <div>
+                  <h5 class="mb-1">Kurikulum Praktis</h5>
+                  <p class="mb-0 text-muted">Materi disusun praktis agar bisa langsung dipakai di projek nyata.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="feature-icon"><i class="bi bi-people"></i></div>
+                <div>
+                  <h5 class="mb-1">Komunitas Aktif</h5>
+                  <p class="mb-0 text-muted">Diskusi dan mentorship dari sesama pelajar serta instruktur.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="d-flex align-items-start gap-3">
+                <div class="feature-icon"><i class="bi bi-award"></i></div>
+                <div>
+                  <h5 class="mb-1">Sertifikat & Portofolio</h5>
+                  <p class="mb-0 text-muted">Selesaikan kursus dan tunjukkan sertifikat di portofoliomu.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARD SECTION KELAS -->
+    <!-- Tampilkan 3 kartu kelas (Python, Figma, Java) dengan gambar dan tombol 'Daftar' -->
+    <section id="kelas" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Kelas Populer</h2>
+          <p class="text-muted">Pilih kelas yang sesuai dan mulai proyek pertamamu.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Kartu Python -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://idwebhost.com/blog/wp-content/uploads/2025/01/261_12-alasan-python-sempurna-untuk-web-development-wajib-tahu-.webp" class="card-img-top" alt="Python">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Python untuk Pemula</h5>
+                <p class="card-text text-muted">Pelajari dasar Python, pemrograman berorientasi objek, dan membuat script berguna.</p>
+                <div class="mt-auto">
+                  <a href="#" class="btn btn-primary">Daftar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kartu Figma -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://cdn.prod.website-files.com/646cb2a160bc4ae7a0eb728e/65952e600e2bf2186a955102_figma.webp" class="card-img-top" alt="Figma">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Figma & UI Design</h5>
+                <p class="card-text text-muted">Belajar membuat mockup, prototyping, dan design system menggunakan Figma.</p>
+                <div class="mt-auto">
+                  <a href="#" class="btn btn-primary">Daftar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kartu Java -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://statik.unesa.ac.id/terapan-ti/thumbnail/0872770a-0edb-4a71-b1a1-a77232f046f3.png" class="card-img-top" alt="Java">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Java: OOP & Aplikasi</h5>
+                <p class="card-text text-muted">Kuasai OOP di Java dan buat aplikasi berbasis desktop atau web sederhana.</p>
+                <div class="mt-auto">
+                  <a href="#" class="btn btn-primary">Daftar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMPLE CONTACT CTA -->
+    <section id="kontak" class="py-5 text-center">
+      <div class="container">
+        <h3 class="fw-bold">Butuh bantuan memilih kelas?</h3>
+        <p class="text-muted">Hubungi tim kami dan dapatkan rekomendasi sesuai minatmu.</p>
+        <a href="#" class="btn btn-outline-primary">Hubungi Kami</a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4">
+      <div class="container d-flex justify-content-between align-items-center">
+        <small class="text-muted">© 2026 Berisik. Semua hak cipta dilindungi.</small>
+        <div>
+          <a href="#" class="text-muted me-3">Syarat</a>
+          <a href="#" class="text-muted">Privasi</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
